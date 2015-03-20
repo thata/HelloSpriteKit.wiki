@@ -1,6 +1,6 @@
 Welcome to the HelloSpriteKit wiki!
 
-[[test]]
-[[/]]
-[[?]]
-[[<script>alert(7);</script>]]
+- [[test]]
+- [[/]]
+- [[?]]
+- [[<script>alert(7);</script>]]
